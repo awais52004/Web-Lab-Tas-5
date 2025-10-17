@@ -1,0 +1,1 @@
+body{font-family:Arial;} .layout{display:grid;grid-template-columns:1fr 2fr 1fr;gap:10px;} aside,main{background:#e0f7fa;padding:10px;text-align:center;}

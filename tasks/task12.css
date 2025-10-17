@@ -1,0 +1,1 @@
+body{font-family:Arial;} form{display:grid;grid-template-columns:1fr 1fr;gap:10px;} input{padding:10px;} @media(max-width:600px){form{grid-template-columns:1fr;}}

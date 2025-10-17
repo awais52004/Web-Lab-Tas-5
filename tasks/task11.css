@@ -1,0 +1,1 @@
+body{font-family:Arial;} .mag{display:grid;grid-template-columns:2fr 1fr;gap:10px;} .main{background:#fff3e0;padding:10px;} .side{background:#e1bee7;padding:10px;} @media(max-width:600px){.mag{grid-template-columns:1fr;}}
